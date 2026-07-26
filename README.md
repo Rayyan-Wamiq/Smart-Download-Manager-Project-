@@ -57,6 +57,9 @@ java Main
 - Add HTTPS/SSL support
 - Save download history and resume incomplete downloads after app restart
 
+## Contact
+   Feel free to reach out for collaboration!
+
 ## 👤 Author
 
 **Rayyan Wamiq**  
